@@ -1,0 +1,6 @@
+resource_group_name = "rg-multicloud-learning"
+location            = "Central India"
+vnet_name           = "vnet-multicloud-learning"
+vnet_address_space  = ["10.20.0.0/16"]
+subnet_name         = "snet-learning"
+subnet_prefixes     = ["10.20.1.0/24"]
